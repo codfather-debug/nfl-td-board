@@ -14123,7 +14123,11 @@
 "gameRate": 0.11,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": true,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14139,7 +14143,11 @@
 "gameRate": 0.081,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": true,
+"teamFirst": true,
+"gameFirst": true
 },
 {
 "week": 16,
@@ -14155,7 +14163,11 @@
 "gameRate": 0.079,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14171,7 +14183,11 @@
 "gameRate": 0.053,
 "isPlay": false,
 "isPick": true,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14184,7 +14200,11 @@
 "status": "",
 "isPlay": false,
 "isPick": false,
-"isSheet": true
+"isSheet": true,
+"played": false,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14200,7 +14220,11 @@
 "gameRate": 0.089,
 "isPlay": true,
 "isPick": true,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14213,7 +14237,11 @@
 "status": "",
 "isPlay": false,
 "isPick": false,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14229,7 +14257,11 @@
 "gameRate": 0.134,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14245,7 +14277,11 @@
 "gameRate": 0.095,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14261,7 +14297,11 @@
 "gameRate": 0.145,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14277,7 +14317,11 @@
 "gameRate": 0.072,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14293,7 +14337,11 @@
 "gameRate": 0.081,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": true,
+"teamFirst": true,
+"gameFirst": true
 },
 {
 "week": 16,
@@ -14309,7 +14357,11 @@
 "gameRate": 0.03,
 "isPlay": false,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14325,7 +14377,11 @@
 "gameRate": 0.068,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14341,7 +14397,11 @@
 "gameRate": 0.057,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": true,
+"teamFirst": true,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14357,7 +14417,11 @@
 "gameRate": 0.046,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14373,7 +14437,11 @@
 "gameRate": 0.103,
 "isPlay": true,
 "isPick": true,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14389,7 +14457,11 @@
 "gameRate": 0.091,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": true,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14405,7 +14477,11 @@
 "gameRate": 0.075,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14421,7 +14497,11 @@
 "gameRate": 0.059,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": true,
+"teamFirst": true,
+"gameFirst": true
 },
 {
 "week": 16,
@@ -14434,7 +14514,11 @@
 "status": "",
 "isPlay": false,
 "isPick": false,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": true,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14450,7 +14534,11 @@
 "gameRate": 0.11,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14466,7 +14554,11 @@
 "gameRate": 0.033,
 "isPlay": false,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14482,7 +14574,11 @@
 "gameRate": 0.105,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": true,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14498,7 +14594,11 @@
 "gameRate": 0.098,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14514,7 +14614,11 @@
 "gameRate": 0.077,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": true,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14530,7 +14634,11 @@
 "gameRate": 0.17,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": true,
+"teamFirst": true,
+"gameFirst": true
 },
 {
 "week": 16,
@@ -14546,7 +14654,11 @@
 "gameRate": 0.082,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14562,7 +14674,11 @@
 "gameRate": 0.073,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": true,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14578,7 +14694,11 @@
 "gameRate": 0.093,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14594,7 +14714,11 @@
 "gameRate": 0.064,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14610,7 +14734,11 @@
 "gameRate": 0.157,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": true,
+"teamFirst": true,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14626,7 +14754,11 @@
 "gameRate": 0.067,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14642,7 +14774,11 @@
 "gameRate": 0.052,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14658,7 +14794,11 @@
 "gameRate": 0.137,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": true,
+"teamFirst": true,
+"gameFirst": true
 },
 {
 "week": 16,
@@ -14674,7 +14814,11 @@
 "gameRate": 0.104,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14690,7 +14834,11 @@
 "gameRate": 0.053,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14706,7 +14854,11 @@
 "gameRate": 0.051,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14722,7 +14874,11 @@
 "gameRate": 0.127,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14738,7 +14894,11 @@
 "gameRate": 0.083,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14754,7 +14914,11 @@
 "gameRate": 0.141,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": true,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14770,7 +14934,11 @@
 "gameRate": 0.057,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14786,7 +14954,11 @@
 "gameRate": 0.051,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": true,
+"teamFirst": true,
+"gameFirst": true
 },
 {
 "week": 16,
@@ -14802,7 +14974,11 @@
 "gameRate": 0.104,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": true,
+"teamFirst": true,
+"gameFirst": true
 },
 {
 "week": 16,
@@ -14818,7 +14994,11 @@
 "gameRate": 0.072,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": true,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14834,7 +15014,11 @@
 "gameRate": 0.068,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14850,7 +15034,11 @@
 "gameRate": 0.048,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14866,7 +15054,11 @@
 "gameRate": 0.042,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14882,7 +15074,11 @@
 "gameRate": 0.038,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14898,7 +15094,11 @@
 "gameRate": 0.139,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14914,7 +15114,11 @@
 "gameRate": 0.08,
 "isPlay": true,
 "isPick": true,
-"isSheet": true
+"isSheet": true,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14930,7 +15134,11 @@
 "gameRate": 0.059,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": true,
+"teamFirst": true,
+"gameFirst": false
 },
 {
 "week": 16,
@@ -14946,20 +15154,24 @@
 "gameRate": 0.034,
 "isPlay": true,
 "isPick": false,
-"isSheet": false
+"isSheet": false,
+"played": true,
+"anyTd": false,
+"teamFirst": false,
+"gameFirst": false
 },
 {
 "week": 16,
 "team": "NYG",
 "opp": "@ DET",
-"imp": 22.25,
-"lockedAt": "2026-12-27T20:27Z",
+"imp": 21.75,
+"lockedAt": "2026-12-29T00:07Z",
 "player": "Cam Skattebo",
 "pos": "RB",
 "status": "Active",
-"anyRate": 0.411,
-"firstRate": 0.193,
-"gameRate": 0.079,
+"anyRate": 0.406,
+"firstRate": 0.196,
+"gameRate": 0.077,
 "isPlay": true,
 "isPick": true,
 "isSheet": true
@@ -14968,14 +15180,14 @@
 "week": 16,
 "team": "NYG",
 "opp": "@ DET",
-"imp": 22.25,
-"lockedAt": "2026-12-27T20:27Z",
+"imp": 21.75,
+"lockedAt": "2026-12-29T00:07Z",
 "player": "Isaiah Likely",
 "pos": "TE",
 "status": "Active",
-"anyRate": 0.334,
-"firstRate": 0.157,
-"gameRate": 0.065,
+"anyRate": 0.332,
+"firstRate": 0.161,
+"gameRate": 0.064,
 "isPlay": true,
 "isPick": false,
 "isSheet": false
@@ -14984,14 +15196,14 @@
 "week": 16,
 "team": "NYG",
 "opp": "@ DET",
-"imp": 22.25,
-"lockedAt": "2026-12-27T20:27Z",
+"imp": 21.75,
+"lockedAt": "2026-12-29T00:07Z",
 "player": "Malik Nabers",
 "pos": "WR",
 "status": "Active",
-"anyRate": 0.314,
-"firstRate": 0.141,
-"gameRate": 0.058,
+"anyRate": 0.308,
+"firstRate": 0.143,
+"gameRate": 0.056,
 "isPlay": true,
 "isPick": false,
 "isSheet": false
@@ -15000,14 +15212,14 @@
 "week": 16,
 "team": "DET",
 "opp": "vs NYG",
-"imp": 28.25,
-"lockedAt": "2026-12-27T20:27Z",
+"imp": 28.75,
+"lockedAt": "2026-12-29T00:07Z",
 "player": "Jahmyr Gibbs",
 "pos": "RB",
 "status": "Active",
 "anyRate": 0.613,
-"firstRate": 0.309,
-"gameRate": 0.197,
+"firstRate": 0.319,
+"gameRate": 0.209,
 "isPlay": true,
 "isPick": true,
 "isSheet": true
@@ -15016,14 +15228,30 @@
 "week": 16,
 "team": "DET",
 "opp": "vs NYG",
-"imp": 28.25,
-"lockedAt": "2026-12-27T20:27Z",
+"imp": 28.75,
+"lockedAt": "2026-12-29T00:07Z",
+"player": "Amon-Ra St. Brown",
+"pos": "WR",
+"status": "Active",
+"anyRate": 0.375,
+"firstRate": 0.137,
+"gameRate": 0.09,
+"isPlay": true,
+"isPick": false,
+"isSheet": false
+},
+{
+"week": 16,
+"team": "DET",
+"opp": "vs NYG",
+"imp": 28.75,
+"lockedAt": "2026-12-29T00:07Z",
 "player": "Sam LaPorta",
 "pos": "TE",
 "status": "Active",
-"anyRate": 0.359,
-"firstRate": 0.138,
-"gameRate": 0.088,
+"anyRate": 0.364,
+"firstRate": 0.143,
+"gameRate": 0.094,
 "isPlay": true,
 "isPick": false,
 "isSheet": false
@@ -15032,30 +15260,14 @@
 "week": 16,
 "team": "DET",
 "opp": "vs NYG",
-"imp": 28.25,
-"lockedAt": "2026-12-27T20:27Z",
-"player": "Amon-Ra St. Brown",
-"pos": "WR",
-"status": "Questionable",
-"anyRate": 0.346,
-"firstRate": 0.122,
-"gameRate": 0.078,
-"isPlay": true,
-"isPick": false,
-"isSheet": false
-},
-{
-"week": 16,
-"team": "DET",
-"opp": "vs NYG",
-"imp": 28.25,
-"lockedAt": "2026-12-27T20:27Z",
+"imp": 28.75,
+"lockedAt": "2026-12-29T00:07Z",
 "player": "Jameson Williams",
 "pos": "WR",
 "status": "Active",
-"anyRate": 0.327,
-"firstRate": 0.119,
-"gameRate": 0.076,
+"anyRate": 0.359,
+"firstRate": 0.134,
+"gameRate": 0.088,
 "isPlay": true,
 "isPick": false,
 "isSheet": false
